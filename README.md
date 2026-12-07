@@ -1,4 +1,4 @@
-# 🎡 Smart Amusement Park Simulator (`multithreaded-execution-java`)
+# 🎡 Smart Amusement Park Simulator 
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Concurrency](https://img.shields.io/badge/Concurrency-Multithreading-blue?style=for-the-badge)
