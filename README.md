@@ -74,37 +74,6 @@ graph TD
 
 ---
 
-## 🚀 Cómo Ejecutar la Simulación
-
-### Requisitos previos
-* Java Development Kit (JDK) 8 o superior instalado.
-
-### Compilación y ejecución desde terminal
-
-1. **Clonar el repositorio:**
-   ```bash
-   git clone https://github.com/tu-usuario/multithreaded-execution-java.git
-   cd multithreaded-execution-java
-   ```
-
-2. **Compilar el código fuente (UTF-8):**
-   ```bash
-   mkdir -p bin
-   javac -encoding UTF-8 -d bin src/parque/*.java src/parque/*/*.java
-   ```
-
-3. **Ejecutar el simulador con parámetros personalizados:**
-   ```bash
-   java -cp bin parque.SimuladorParque <num_clientes> <max_tiques> <aforo_max> <num_canastas> <num_sillas>
-   ```
-
-   **Ejemplo de ejecución (50 clientes, máx. 5 tiques/pulsera, aforo de 15, 3 canastas, 6 sillas):**
-   ```bash
-   java -cp bin parque.SimuladorParque 50 5 15 3 6
-   ```
-
----
-
 ## 📊 Ejemplo de Salida (Telemetría del Supervisor)
 
 ```text
